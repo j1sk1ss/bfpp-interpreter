@@ -3,3 +3,4 @@ include/bf/compiler.h
 .gitignore
 build-make/*
 /target/
+AGENTS.md

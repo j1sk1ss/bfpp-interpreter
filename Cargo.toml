@@ -1,0 +1,11 @@
+[package]
+name = "bfpp"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+path = "rust/src/lib.rs"
+
+[[bin]]
+name = "bfpp"
+path = "rust/src/main.rs"
