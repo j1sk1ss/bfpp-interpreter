@@ -56,3 +56,12 @@ python3 -B tests/test_cli.py ./target/release/bfpp
 ### Что **только** понижает балл
 
 - Наличие неоправданных предупреждений о качестве кода.
+
+## Запуск версии на Rust
+
+```sh
+cargo +stable build --locked --release --bin bfpp
+./target/release/bfpp --dialect=bf examples/hello.bf
+```
+
+По умолчанию — `--dialect=bfpp` и `--tape=grow`. Фиксированная лента — `--tape=fixed`. Ввод через `stdin`.
