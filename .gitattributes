@@ -1,0 +1,3 @@
+# Preserve the syntax error byte offset and the exact binary output.
+/tests/fixtures/compiler/open.bf text eol=lf
+/tests/fixtures/cli/hello.bin -text
